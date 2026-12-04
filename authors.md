@@ -17,6 +17,9 @@
 - **Júlia Nascimento Barreto**. Author.
   [](https://orcid.org/0009-0004-2851-7770)
 
+- **Hortênsia Nunes Braz de Oliveira**. Author.
+  [](https://orcid.org/0009-0002-3638-7211)
+
 - **Authors of the vendored Rust crates**. Contributor, copyright
   holder.  
   see inst/AUTHORS for the bundled crates and their licences
@@ -27,13 +30,13 @@ Source:
 [`DESCRIPTION`](https://github.com/StrategicProjects/pdfsigner/blob/main/DESCRIPTION)
 
 Leite A, Vasconcelos H, Bezerra D, Wasiliew M, Amorim C, Nascimento
-Barreto J (2026). *pdfsigner: Digitally Sign and Verify PDF Documents*.
-R package version 0.3.0,
+Barreto J, Nunes Braz de Oliveira H (2026). *pdfsigner: Digitally Sign
+and Verify PDF Documents*. R package version 0.3.0,
 <https://github.com/StrategicProjects/pdfsigner>.
 
     @Manual{,
       title = {pdfsigner: Digitally Sign and Verify PDF Documents},
-      author = {André Leite and Hugo Vasconcelos and Diogo Bezerra and Marcos Wasiliew and Carlos Amorim and Júlia {Nascimento Barreto}},
+      author = {André Leite and Hugo Vasconcelos and Diogo Bezerra and Marcos Wasiliew and Carlos Amorim and Júlia {Nascimento Barreto} and Hortênsia {Nunes Braz de Oliveira}},
       year = {2026},
       note = {R package version 0.3.0},
       url = {https://github.com/StrategicProjects/pdfsigner},
