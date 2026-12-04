@@ -21,6 +21,9 @@ Authors@R: c(
                      comment = c(ORCID = "0000-0001-6315-8305")),
               person("Júlia", "Nascimento Barreto", email = "juliabarreto@gd.seplag.pe.gov.br", role = "aut",
                      comment = c(ORCID = "0009-0004-2851-7770")),
+              person("Hortênsia", "Nunes Braz de Oliveira",
+                     email = "hortensia.nunes@condepefidem.pe.gov.br", role = "aut",
+                     comment = c(ORCID = "0009-0002-3638-7211")),
               person("Authors of the vendored Rust crates",
                 role = c("ctb", "cph"),
                 comment = "see inst/AUTHORS for the bundled crates and their licences")
